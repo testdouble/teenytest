@@ -32,7 +32,7 @@
   "dependencies": {
     "async": "^3.2.4",
     "function-names-at-line": "^1.1.0",
-    "glob": "^8.1.0",
+    "glob": "^14.0.6",
     "lodash": "^4.17.21",
     "lodash-deeper": "^1.1.0",
     "minimist": "^1.2.8",
